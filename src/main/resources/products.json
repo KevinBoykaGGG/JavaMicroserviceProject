@@ -1,0 +1,26 @@
+[
+  {
+    "id": 1,
+    "name": "Xbox Series s",
+    "price": 499.0,
+    "stock": 100
+  },
+  {
+    "id": 2,
+    "name": "Play Station 5 pro",
+    "price": 999.99,
+    "stock": 300
+  },
+  {
+    "id": 3,
+    "name": "Tablet Galaxy a9+",
+    "price": 5999.99,
+    "stock": 1500
+  },
+  {
+    "id": 4,
+    "name": "Nintendo Switch 2 OLED",
+    "price": 899.99,
+    "stock": 150
+  }
+]
